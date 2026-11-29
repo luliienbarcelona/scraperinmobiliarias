@@ -12,7 +12,7 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_nonzero": true,
-    "last_nonzero": "2026-11-29T17:42:58.833090+00:00",
+    "last_nonzero": "2026-11-29T23:20:31.554975+00:00",
     "zero_since": null
   },
   "Finques March": {
@@ -28,7 +28,7 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_nonzero": true,
-    "last_nonzero": "2026-11-29T17:43:16.150546+00:00",
+    "last_nonzero": "2026-11-29T23:20:45.777654+00:00",
     "zero_since": null
   },
   "Fotocasa": {
@@ -44,7 +44,7 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_nonzero": true,
-    "last_nonzero": "2026-11-29T17:42:44.076124+00:00",
+    "last_nonzero": "2026-11-29T23:20:16.721464+00:00",
     "zero_since": null
   },
   "Monapart": {
