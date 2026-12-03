@@ -119,6 +119,10 @@
     "m2": 81.0,
     "price": 1588.0
   },
+  "https://fincasgaudi.com/apartamento-en-barcelona-vila-olimpica-con-ascensor-es1784817.html": {
+    "m2": 62.0,
+    "price": 1761.0
+  },
   "https://fincasgaudi.com/atico-en-barcelona-vila-olimpica-con-ascensor-es1671239.html": {
     "m2": 69.0,
     "price": 560000.0
@@ -167,6 +171,10 @@
     "m2": 156.0,
     "price": 970000.0
   },
+  "https://fincasgaudi.com/triplex-en-barcelona-vila-olimpica-con-vistas-es1797320.html": {
+    "m2": 143.0,
+    "price": 2737.0
+  },
   "https://fincasolle.com/propiedad-alquiler/local-comercial--en-alquiler-r-calle-venezuela-barcelona--30539357": {
     "m2": 2.0,
     "price": 900.0
@@ -207,6 +215,14 @@
     "m2": 2.0,
     "price": 836.0
   },
+  "https://fincasolle.com/propiedad/amplia-vivienda-en-finca-senorial-con-conserje-31032799": {
+    "m2": 2.0,
+    "price": 725000.0
+  },
+  "https://fincasolle.com/propiedad/amplia-vivienda-en-finca-senorial-con-conserje-31032799/": {
+    "m2": 2.0,
+    "price": 725000.0
+  },
   "https://fincasolle.com/propiedad/atico-junto-a-francesc-macia-23493921": {
     "m2": 2.0,
     "price": 1563.0
@@ -214,6 +230,14 @@
   "https://fincasolle.com/propiedad/atico-junto-a-francesc-macia-23493921/": {
     "m2": 2.0,
     "price": 1563.0
+  },
+  "https://fincasolle.com/propiedad/pianta-baja-reformada-en-calle-arago--31044100": {
+    "m2": 2.0,
+    "price": 417000.0
+  },
+  "https://fincasolle.com/propiedad/pianta-baja-reformada-en-calle-arago--31044100/": {
+    "m2": 2.0,
+    "price": 417000.0
   },
   "https://fincasolle.com/propiedad/piso-amplio-con-opcion-a-parking-en-calle-corsega-30922239": {
     "m2": 2.0,
