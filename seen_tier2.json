@@ -563,6 +563,10 @@
     "m2": 85.0,
     "price": 430000.0
   },
+  "https://rentola.es/alquiler/pisos/barcelona?rent_reduced=true": {
+    "m2": 31.0,
+    "price": 525.0
+  },
   "https://rentola.es/listings/amazing-single-bedroom-with-balcony-in-a-5-bedroom-apartment-pa79dfb": {
     "m2": 39.0,
     "price": 650.0
@@ -574,6 +578,14 @@
   "https://rentola.es/listings/carrer-de-sant-antoni-abat-p3dab35": {
     "m2": 40.0,
     "price": 1110.0
+  },
+  "https://rentola.es/listings/double-bedroom-in-7-bedroom-apartment-p179888": {
+    "m2": 47.0,
+    "price": 785.0
+  },
+  "https://rentola.es/listings/huge-double-bedroom-with-balcony-and-and-extra-simple-single-bedroom-in-barcelona-p4710c3": {
+    "m2": 71.0,
+    "price": 1200.0
   },
   "https://rentola.es/listings/office-for-rent-in-el-clot-barcelona-city-barcelona-p568b57": {
     "m2": 230.0,
@@ -798,6 +810,22 @@
   "https://www.peraireinmobiliaria.com/propiedad-alquiler/inmueble-sin-cedula-de-habitabilidad-con-el-iva-incluido-29889709/": {
     "m2": 2.0,
     "price": 950.0
+  },
+  "https://www.peraireinmobiliaria.com/propiedad-alquiler/luminosa-y-diafana-en-edificio-corporativo-junto-a-av-meridiana-y-marina-30987616": {
+    "m2": 2.0,
+    "price": 3400.0
+  },
+  "https://www.peraireinmobiliaria.com/propiedad-alquiler/luminosa-y-diafana-en-edificio-corporativo-junto-a-av-meridiana-y-marina-30987616/": {
+    "m2": 2.0,
+    "price": 3400.0
+  },
+  "https://www.peraireinmobiliaria.com/propiedad-alquiler/luminosa-y-diafana-en-edificio-corporativo-junto-a-av-meridiana-y-marina-31000970": {
+    "m2": 2.0,
+    "price": 1700.0
+  },
+  "https://www.peraireinmobiliaria.com/propiedad-alquiler/luminosa-y-diafana-en-edificio-corporativo-junto-a-av-meridiana-y-marina-31000970/": {
+    "m2": 2.0,
+    "price": 1700.0
   },
   "https://www.peraireinmobiliaria.com/propiedad/piso-luminoso-situado-en-passatge-dalio-28766661": {
     "m2": 2.0,
