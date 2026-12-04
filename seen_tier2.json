@@ -87,6 +87,10 @@
     "m2": 10.0,
     "price": 500.0
   },
+  "https://coldwellbanker.es/barcelona/dreta-de-eixample/espectacular-piso-de-alquiler-temporal-en-eixample-dreta-barcelona": {
+    "m2": 154.0,
+    "price": 14500.0
+  },
   "https://coldwellbanker.es/barcelona/dreta-de-eixample/piso-en-alquiler-en-la-dreta-de-l-eixample": {
     "m2": 196.0,
     "price": 10000.0
@@ -222,6 +226,14 @@
   "https://fincasolle.com/propiedad/amplia-vivienda-en-finca-senorial-con-conserje-31032799/": {
     "m2": 2.0,
     "price": 725000.0
+  },
+  "https://fincasolle.com/propiedad/apartamento-con-amplia-terraza-en-gracia-31062765": {
+    "m2": 2.0,
+    "price": 357000.0
+  },
+  "https://fincasolle.com/propiedad/apartamento-con-amplia-terraza-en-gracia-31062765/": {
+    "m2": 2.0,
+    "price": 357000.0
   },
   "https://fincasolle.com/propiedad/atico-junto-a-francesc-macia-23493921": {
     "m2": 2.0,
