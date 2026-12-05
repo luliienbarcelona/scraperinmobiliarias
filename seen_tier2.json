@@ -879,6 +879,102 @@
     "m2": 2.0,
     "price": 26500.0
   },
+  "https://www.premiumhouses.es/alella/casa-independiente-en-alquiler-en-el-centro-de-alella-con-piscina-comunitaria": {
+    "m2": 420.0,
+    "price": 4100.0
+  },
+  "https://www.premiumhouses.es/alquilar": {
+    "m2": 246.0,
+    "price": 2400.0
+  },
+  "https://www.premiumhouses.es/aticos-alquiler-barcelona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/aticos-alquiler-maresme": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/barcelona-ciudad/central/local-comercial-en-alquiler-en-paseo-de-gracia": {
+    "m2": 500.0,
+    "price": 35000.0
+  },
+  "https://www.premiumhouses.es/ca/barcelona-ciutat/central/local-comercial-en-alquiler-en-paseo-de-gracia": {
+    "m2": 500.0,
+    "price": 35000.0
+  },
+  "https://www.premiumhouses.es/caldes-estrac/casa-a-la-venta-frente-al-mar-en-caldes-d-estrac": {
+    "m2": 266.0,
+    "price": 1950000.0
+  },
+  "https://www.premiumhouses.es/casas-alquiler-barcelona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-alquiler-sitges": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/duplex-alquiler-barcelona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/en/barcelona-city/central/local-comercial-en-alquiler-en-paseo-de-gracia": {
+    "m2": 500.0,
+    "price": 35.0
+  },
+  "https://www.premiumhouses.es/fr/caldes-estrac/casa-a-la-venta-frente-al-mar-en-caldes-d-estrac": {
+    "m2": 266.0,
+    "price": 1950000.0
+  },
+  "https://www.premiumhouses.es/fr/ville-de-barcelona/central/local-comercial-en-alquiler-en-paseo-de-gracia": {
+    "m2": 500.0,
+    "price": 35000.0
+  },
+  "https://www.premiumhouses.es/gava/apartamento-alquiler-en-gava-mar-gava": {
+    "m2": 136.0,
+    "price": 1600.0
+  },
+  "https://www.premiumhouses.es/lloret-de-mar/el-caracter-de-la-piedra-natural-con-vistas-de-vertigo-en-alquiler-en-lloret-de-mar": {
+    "m2": 912.0,
+    "price": 2950000.0
+  },
+  "https://www.premiumhouses.es/pisos-alquiler-barcelona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/pisos-alquiler-sitges": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/propiedades-alquiler-barcelona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/propiedades-alquiler-sitges": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/ru/barcelona-gorod/central/local-comercial-en-alquiler-en-paseo-de-gracia": {
+    "m2": 500.0,
+    "price": 35000.0
+  },
+  "https://www.premiumhouses.es/sant-vicenc-de-montalt/adosado-en-alquiler-con-jardin-privado-y-vistas-al-mar-en-supermaresme": {
+    "m2": 264.0,
+    "price": 3280.0
+  },
+  "https://www.premiumhouses.es/sitges/centre/piso-amueblado-en-alquiler-en-el-centro-de-sitges": {
+    "m2": 138.0,
+    "price": 2040.0
+  },
+  "https://www.premiumhouses.es/tiana/adosado-en-alquiler-en-tiana-zona-can-castella": {
+    "m2": 344.0,
+    "price": 4600.0
+  },
+  "https://www.premiumhouses.es/vilanova-la-geltru/exclusiva-casa-frente-al-mar": {
+    "m2": 290.0,
+    "price": 3900000.0
+  },
   "https://www.tecnocasa.es/alquiler/local-comercial/barcelona/barcelona/568884.html": {
     "m2": 120.0,
     "price": 900.0
