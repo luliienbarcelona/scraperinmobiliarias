@@ -2356,5 +2356,25 @@
     "last_new_listing": null,
     "failure_count": 0,
     "notes": "Descartada por discovery automático: no se ve ningún m² en el HTML crudo (puede ser JS, o no tiene listado en esta página) / sitemap: tiene sitemap (276 fichas) pero ninguna de las 8 muestreadas tiene precio+m2+zona en HTML crudo (puede ser JS también en la ficha) / Playwright: ni renderizando con navegador aparece ningún m² (puede que este sí necesite login, o que el listado esté vacío)."
+  },
+  {
+    "name": "premiumhouses.es",
+    "domain": "premiumhouses.es",
+    "rental_url": "https://www.premiumhouses.es/barcelona-ciudad/fort-pienc",
+    "source_type": "agency",
+    "scraper_type": "sitemap",
+    "module": null,
+    "href_pattern": null,
+    "tier": 2,
+    "active": true,
+    "last_scrape": null,
+    "last_new_listing": null,
+    "failure_count": 0,
+    "notes": "Sumada automáticamente por discovery, vía sitemap (sitemap con 6908 fichas, 3/8 muestreadas OK (ej. https://www.premiumhouses.es/alquilar)). Revisar a mano si conviene afinar el patrón.",
+    "sitemap_urls": [
+      "http://www.premiumhouses.es/sitemap.xml"
+    ],
+    "url_filter_pattern": "alquil|lloguer|rent",
+    "max_new_per_run": 40
   }
 ]
