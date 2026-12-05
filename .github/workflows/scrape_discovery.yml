@@ -1,8 +1,9 @@
 name: Discovery (busca inmobiliarias nuevas, 2 veces por dia)
 
 on:
-  schedule:
-    - cron: "0 7,19 * * *"
+  # PAUSADO (reemplazado por Alertas-pisos-BCN). Para reactivar, descomentá:
+  # schedule:
+  #   - cron: "0 7,19 * * *"
   workflow_dispatch: {}
 
 jobs:

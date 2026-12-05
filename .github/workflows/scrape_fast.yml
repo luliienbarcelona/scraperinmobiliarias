@@ -1,8 +1,9 @@
 name: Scraper rapido (Tier 1, inmobiliarias verificadas y Fotocasa)
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
+  # PAUSADO (reemplazado por Alertas-pisos-BCN). Para reactivar, descomentá:
+  # schedule:
+  #   - cron: "*/5 * * * *"
   workflow_dispatch: {}
 
 jobs:

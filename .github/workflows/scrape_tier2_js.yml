@@ -1,8 +1,9 @@
 name: Scraper Tier 2 JS (inmobiliarias que necesitan navegador, cada 30 min)
 
 on:
-  schedule:
-    - cron: "*/30 * * * *"
+  # PAUSADO (reemplazado por Alertas-pisos-BCN). Para reactivar, descomentá:
+  # schedule:
+  #   - cron: "*/30 * * * *"
   workflow_dispatch: {}
 
 jobs:
