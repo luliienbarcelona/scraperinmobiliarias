@@ -891,7 +891,15 @@
     "m2": 40.0,
     "price": 100.0
   },
+  "https://www.premiumhouses.es/aticos-alquiler-costa-brava": {
+    "m2": 40.0,
+    "price": 100.0
+  },
   "https://www.premiumhouses.es/aticos-alquiler-maresme": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/aticos-alquiler-sitges": {
     "m2": 40.0,
     "price": 100.0
   },
@@ -911,11 +919,135 @@
     "m2": 40.0,
     "price": 100.0
   },
+  "https://www.premiumhouses.es/casas-alquiler-costa-brava": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-alquiler-maresme": {
+    "m2": 40.0,
+    "price": 100.0
+  },
   "https://www.premiumhouses.es/casas-alquiler-sitges": {
     "m2": 40.0,
     "price": 100.0
   },
+  "https://www.premiumhouses.es/casas-en-alquiler": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-alella": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-arenys-de-mar": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-argentona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-barcelona-ciudad": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-cabrera-de-mar": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-cabrils": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-canet-de-mar": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-castelldefels": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-el-masnou": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-gava": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-la-salut-barcelona-ciudad": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-levantina-sitges": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-mataro": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-montgat": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-sant-andreu-de-llavaneres": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-sant-pol-de-mar": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-sant-sebastia-sitges": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-sant-vicenc-de-montalt": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-sitges": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-teia": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-tiana": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-vallromanes": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-vilanova-del-valles": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-vilassar-de-dalt": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/casas-en-alquiler-en-vilassar-de-mar": {
+    "m2": 40.0,
+    "price": 100.0
+  },
   "https://www.premiumhouses.es/duplex-alquiler-barcelona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/duplex-alquiler-costa-brava": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/duplex-alquiler-maresme": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/duplex-alquiler-sitges": {
     "m2": 40.0,
     "price": 100.0
   },
@@ -943,11 +1075,39 @@
     "m2": 40.0,
     "price": 100.0
   },
+  "https://www.premiumhouses.es/pisos-alquiler-costa-brava": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/pisos-alquiler-maresme": {
+    "m2": 40.0,
+    "price": 100.0
+  },
   "https://www.premiumhouses.es/pisos-alquiler-sitges": {
     "m2": 40.0,
     "price": 100.0
   },
+  "https://www.premiumhouses.es/pisos-en-alquiler": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/pisos-en-alquiler-en-arenys-de-mar": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/pisos-en-alquiler-en-barcelona-ciudad": {
+    "m2": 40.0,
+    "price": 100.0
+  },
   "https://www.premiumhouses.es/propiedades-alquiler-barcelona": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/propiedades-alquiler-costa-brava": {
+    "m2": 40.0,
+    "price": 100.0
+  },
+  "https://www.premiumhouses.es/propiedades-alquiler-maresme": {
     "m2": 40.0,
     "price": 100.0
   },
