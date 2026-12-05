@@ -2376,5 +2376,19 @@
     ],
     "url_filter_pattern": "alquil|lloguer|rent",
     "max_new_per_run": 40
+  },
+  {
+    "name": "gruphabitat.cat",
+    "domain": "gruphabitat.cat",
+    "rental_url": "https://www.gruphabitat.cat/ca/grup-habitat-eixample/",
+    "source_type": "agency",
+    "scraper_type": null,
+    "module": null,
+    "tier": null,
+    "active": false,
+    "last_scrape": null,
+    "last_new_listing": null,
+    "failure_count": 0,
+    "notes": "Descartada por discovery automático: no se ve ningún m² en el HTML crudo (puede ser JS, o no tiene listado en esta página) / en la home tampoco: no se ve ningún m² en el HTML crudo (puede ser JS, o no tiene listado en esta página) / sitemap: tiene sitemap (128 fichas) pero ninguna de las 8 muestreadas tiene precio+m2+zona en HTML crudo (puede ser JS también en la ficha) / Playwright: ni renderizando con navegador aparece ningún m² (puede que este sí necesite login, o que el listado esté vacío)."
   }
 ]
